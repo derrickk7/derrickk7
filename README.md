@@ -5,7 +5,7 @@
   <img alt="Derrick Harlison Yeo, Business Analytics and Mathematics, National University of Singapore. The chart shows home prices near new train stations rising above similar places after the stations were announced, while places with no new station stayed within about 5% either way." src="images/banner-light.svg" width="100%">
 </picture>
 
-<sub>This chart uses real results from the project below. The orange line is the average of four areas near a new train line. Each grey line is a random group of four places where no station opened.</sub>
+<sub>This chart uses real results from the project below. The thick line is the average of four areas near a new train line. Each grey line is a random group of four places where no station opened.</sub>
 
 I'm a Year 1 student at the National University of Singapore, studying Business Analytics with a second major in Mathematics. I like using data to answer practical questions, and then checking whether the answer really holds up.
 
